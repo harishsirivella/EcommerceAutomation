@@ -22,4 +22,10 @@ public class LoginTest {
 		Thread.sleep(5000);
 	}
 
+	@Test(description = "Verify valid user login", groups = { "Sanity", "Regression" }, dataProviderClass = com.ui.dataproviders.LoginDataProvider.class, dataProvider = "LoginTestCSVDataProvider")
+	public void loginTestCSV(User user) throws InterruptedException {
+		assertEquals(homePage.gotoLoginPage().doLoginWith(user.getEmailAddress(), user.getPassword()).getUserName(),
+				"Rahul Test");
+		Thread.sleep(5000);
+	}
 }

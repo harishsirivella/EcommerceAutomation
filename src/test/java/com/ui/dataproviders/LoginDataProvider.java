@@ -11,6 +11,7 @@ import org.testng.annotations.DataProvider;
 
 import com.ui.pojo.TestData;
 import com.ui.pojo.User;
+import com.utility.CSVReaderUtility;
 import com.google.gson.Gson;
 
 public class LoginDataProvider {
@@ -27,6 +28,11 @@ public class LoginDataProvider {
 			dataToReturn.add(new Object[]  {user});
 		}
 		return dataToReturn.iterator();
+	}
+	
+	@DataProvider(name = "LoginTestCSVDataProvider")
+	public Iterator<User> loginCSVDataProvider() {
+		return CSVReaderUtility.readCSVFile("loginData.csv");
 	}
 
 }

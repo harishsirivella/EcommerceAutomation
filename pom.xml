@@ -8,15 +8,12 @@
 	<name>Ecommerce-Automation</name>
 	<description>This automation framework for ecommerce application</description>
 	<dependencies>
-		<!--
-		https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
 		<dependency>
 			<groupId>org.seleniumhq.selenium</groupId>
 			<artifactId>selenium-java</artifactId>
 			<version>4.35.0</version>
 		</dependency>
 
-		<!-- https://mvnrepository.com/artifact/org.testng/testng -->
 		<dependency>
 			<groupId>org.testng</groupId>
 			<artifactId>testng</artifactId>
@@ -29,5 +26,11 @@
 			<artifactId>gson</artifactId>
 			<version>2.13.2</version>
 		</dependency>
+		<dependency>
+		    <groupId>com.opencsv</groupId>
+		    <artifactId>opencsv</artifactId>
+		    <version>5.12.0</version>
+		</dependency>
+		
 	</dependencies>
 </project>
